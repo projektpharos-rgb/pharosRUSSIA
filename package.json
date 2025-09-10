@@ -2,6 +2,7 @@
   "name": "pharos-russia-mint-dapp",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Pharos Russia NFT mint dapp",
   "scripts": {
     "dev": "vite",
